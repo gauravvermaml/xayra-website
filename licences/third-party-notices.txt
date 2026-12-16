@@ -12885,6 +12885,23 @@ Modifications, made by Gaurav Verma in September 2026:
 The Apache License 2.0 applies to this model. The proprietary notice in
 the repository's `LICENSE` doesn't restrict any right that licence grants.
 
+## Fine-tuned Qwen2.5-1.5B-Instruct (second release) — `pilot-a-v2-q4_k_m.gguf`
+
+This model is a **modified version** of Qwen2.5-1.5B-Instruct by the Qwen
+team, Alibaba Cloud (Copyright 2024 Alibaba Cloud), licensed under the
+Apache License, Version 2.0. A copy of that licence is in
+[`Qwen2.5-1.5B-Instruct-LICENSE.txt`](Qwen2.5-1.5B-Instruct-LICENSE.txt).
+
+Modifications, made by Gaurav Verma in December 2026:
+
+- Supervised fine-tuning, starting from Qwen2.5-1.5B-Instruct, on a
+  synthetic dataset (to-do extraction and note-grounded answers; no user
+  data).
+- The result was converted to GGUF and quantized to Q4_K_M.
+
+The Apache License 2.0 applies to this model. The proprietary notice in
+the repository's `LICENSE` doesn't restrict any right that licence grants.
+
 ## Qwen2.5-1.5B-Instruct (unmodified) — `qwen2.5-1.5b-instruct-q4_k_m.gguf`
 
 An unmodified copy of `Qwen/Qwen2.5-1.5B-Instruct-GGUF`
