@@ -45,3 +45,4 @@ a:focus-visible,summary:focus-visible,.shot-strip:focus-visible{outline:3px soli
 .cta-end .play-badge{margin-left:0}
 @media(min-width:860px){.hero-grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.qr-card{display:block;justify-self:end;width:100%;max-width:260px;text-align:center;background:#fff;border:1px solid var(--border);border-radius:16px;padding:18px}.qr-card img{display:block;width:100%;height:auto}.qr-card p{margin:10px 0 0;font-size:.9rem;color:var(--muted)}}
 @media(max-width:700px){.shot-strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.shot-strip figure{flex:0 0 66%;scroll-snap-align:start}.play-badge img{width:min(100%,240px)}}
+.hero .launch-note{margin:10px 0 0;font-size:.85rem;color:var(--muted)}
