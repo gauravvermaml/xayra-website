@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xayra.org/sitemap.xml
