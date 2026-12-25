@@ -50,3 +50,5 @@ a:focus-visible,summary:focus-visible,.shot-strip:focus-visible{outline:3px soli
 .inspiration .science h2{font-size:1.25rem;letter-spacing:-.02em;margin:0 0 12px}
 .links a[aria-current=page]{color:var(--purple);font-weight:650}
 .facts li:last-child{margin-bottom:0}
+.install-end{display:none}
+@media(max-width:859px){.hero .play-badge,.hero .launch-note,.hero .qr-card{display:none}.install-end{display:block;text-align:left;padding:36px 0 44px}.install-end .play-badge{margin-top:8px}.install-end .launch-note{margin:10px 0 0;font-size:.85rem;color:var(--muted)}.install-end .qr-card{margin-top:16px}}
