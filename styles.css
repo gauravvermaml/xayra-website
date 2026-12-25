@@ -27,7 +27,7 @@ a:focus-visible,summary:focus-visible,.shot-strip:focus-visible{outline:3px soli
 .hero-grid{display:grid;grid-template-columns:1fr;gap:32px;align-items:center}
 .play-badge{display:inline-block;margin-top:12px;line-height:0;margin-left:-14px}
 .play-badge img{display:block;width:min(100%,260px);height:auto}
-.qr-card{display:none}
+.qr-card{display:block;width:100%;max-width:220px;margin:8px 0 0;text-align:center;background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px}.qr-card img{display:block;width:100%;height:auto}.qr-card p{margin:10px 0 0;font-size:.9rem;color:var(--muted)}.qr-cap-desktop{display:none}
 .hero .availability{max-width:560px}
 .highlights .card h3{color:var(--ink)}
 .shot-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -43,10 +43,12 @@ a:focus-visible,summary:focus-visible,.shot-strip:focus-visible{outline:3px soli
 .faq details p{margin:0 0 16px;color:var(--muted)}
 .cta-end{text-align:center}
 .cta-end .play-badge{margin-left:0}
-@media(min-width:860px){.hero-grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.qr-card{display:block;justify-self:end;width:100%;max-width:260px;text-align:center;background:#fff;border:1px solid var(--border);border-radius:16px;padding:18px}.qr-card img{display:block;width:100%;height:auto}.qr-card p{margin:10px 0 0;font-size:.9rem;color:var(--muted)}}
+@media(min-width:860px){.hero-grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.qr-card{display:block;justify-self:end;width:100%;max-width:260px;margin:0;text-align:center;background:#fff;border:1px solid var(--border);border-radius:16px;padding:18px}.qr-card img{display:block;width:100%;height:auto}.qr-card p{margin:10px 0 0;font-size:.9rem;color:var(--muted)}.qr-cap-mobile{display:none}.qr-cap-desktop{display:inline}}
 @media(max-width:700px){.shot-strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.shot-strip figure{flex:0 0 66%;scroll-snap-align:start}.play-badge img{width:min(100%,240px)}}
 .hero .launch-note{margin:10px 0 0;font-size:.85rem;color:var(--muted)}
 .inspiration h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;letter-spacing:-.04em;max-width:760px;margin:12px 0 28px}
 .inspiration .science h2{font-size:1.25rem;letter-spacing:-.02em;margin:0 0 12px}
 .links a[aria-current=page]{color:var(--purple);font-weight:650}
 .facts li:last-child{margin-bottom:0}
+.install-end{display:none}
+@media(max-width:859px){.hero .play-badge,.hero .launch-note,.hero .qr-card{display:none}.install-end{display:block;text-align:left;padding:36px 0 44px}.install-end .play-badge{margin-top:8px}.install-end .launch-note{margin:10px 0 0;font-size:.85rem;color:var(--muted)}.install-end .qr-card{margin-top:16px}}
