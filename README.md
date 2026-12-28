@@ -22,7 +22,7 @@ when the stylesheet changes so browsers fetch the new file.
 ## Pages
 
 `index.html` (home), `support/`, `privacy/`, `terms/`, `data-deletion/`,
-`styles.css`, `assets/`.
+`styles.css`, `home.css` (homepage only), `assets/`.
 
 ## Legal pages
 
