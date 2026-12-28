@@ -52,3 +52,9 @@ a:focus-visible,summary:focus-visible,.shot-strip:focus-visible{outline:3px soli
 .facts li:last-child{margin-bottom:0}
 .install-end{display:none}
 @media(max-width:859px){.hero .play-badge,.hero .launch-note,.hero .qr-card{display:none}.install-end{display:block;text-align:left;padding:36px 0 44px}.install-end .play-badge{margin-top:8px}.install-end .launch-note{margin:10px 0 0;font-size:.85rem;color:var(--muted)}.install-end .qr-card{margin-top:16px}}
+
+/* Shared header navigation: Home | Inspiration | Privacy | Terms | Support | Get Xayra */
+.nav .links{margin-left:auto;align-items:center}
+.nav-cta{background:#4e3e81;color:#fff;text-decoration:none;font-size:14px;font-weight:650;line-height:1.6;border-radius:8px;padding:10px 18px;margin-left:6px;white-space:nowrap}
+.nav-cta:hover{color:#fff;background:#5d4c96}
+@media(max-width:700px){.nav{flex-direction:row;flex-wrap:wrap;align-items:center;min-height:0;padding-top:12px;padding-bottom:12px;gap:6px 12px}.nav .logo{order:1}.nav-cta{order:2;margin-left:auto;font-size:13px;padding:9px 14px}.nav .links{order:3;flex-basis:100%;margin-left:0;gap:2px 18px}.nav .links a{padding:7px 0}}
