@@ -19,6 +19,12 @@ the live pages; a commit on `main` alone doesn't prove the site changed.
 `styles.css` is referenced with a version query (`/styles.css?v=N`); bump it
 when the stylesheet changes so browsers fetch the new file.
 
+## Brand
+
+Customer-facing content follows the canonical brand guide, `BRAND.md` in the
+app repository (`gauravvermaml/Xayra`). This repository keeps no copy; see
+`CLAUDE.md`.
+
 ## Pages
 
 `index.html` (home), `support/`, `privacy/`, `terms/`, `data-deletion/`,
