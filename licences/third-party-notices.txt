@@ -1,6 +1,6 @@
 XAYRA — OPEN-SOURCE LICENCES AND THIRD-PARTY NOTICES
 
-Xayra for Android, versions 2.2.6 (60) and later, including 2.2.12 (66), until this file is updated.
+Xayra for Android, versions 2.2.6 (60) and later, including 2.2.13 (67), until this file is updated.
 Xayra's own code is proprietary (© 2026 Gaurav Verma). Xayra includes the
 third-party software listed below. Each item remains under its own licence,
 reproduced here as published by its authors. Nothing in this file changes
